@@ -5,7 +5,8 @@ work, and the repository host.  The robot's own hardware and software
 are in the other outlines.
 
 Surveyed on 2026-11-19 for Ken, from the pages linked at the end.
-Nothing here has been installed or tried.
+Buzz has been in use since 2026-11-20; each section says what was
+tried and when.
 
 ## Shared workspace
 
@@ -219,7 +220,11 @@ Against, and unknowns:
 ## Repository host
 
 The project needs a public repository.  Decided 2026-11-19 (Ken):
-GitHub.  The repository is not created yet.
+GitHub.  The repository was created on 2026-11-20:
+<https://github.com/ksedgwic/ball-beetle>, default branch `master`.
+Anyone can clone it over https without a login.  Pushing a branch
+needs collaborator access, which Ken grants.  `CONTRIBUTING.md` says
+how changes reach `master`.
 
 ### GitHub
 
